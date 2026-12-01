@@ -87,6 +87,21 @@ const BASE_ARTICLES: Article[] = [
       { h: "Respeto a la representación en cada territorio", p: ["La representación procesal en cada procedimiento se ejerce por el procurador que corresponda conforme a la normativa aplicable. La coordinación no sustituye esa representación: la organiza y la hace más eficaz para el despacho."] },
     ],
   },
+  {
+    slug: "diferencia-abogado-procurador",
+    title: "Diferencia entre abogado y procurador: quién hace qué en un juicio",
+    description: "Diferencia entre abogado y procurador: el abogado dirige la defensa y el procurador representa en el procedimiento. Cuándo hacen falta los dos.",
+    date: "2026-12-01",
+    body: [
+      { p: ["Quien se enfrenta por primera vez a un procedimiento judicial suele preguntarse por qué necesita dos profesionales. La respuesta corta es que hacen trabajos distintos, y que la ley reparte las funciones entre ellos."] },
+      { h: "El abogado: dirección y defensa", p: ["El abogado es quien asesora, diseña la estrategia, redacta los escritos jurídicos y defiende a la parte en las vistas. La Ley Orgánica del Poder Judicial lo describe como quien ejerce la dirección y defensa de las partes."] },
+      { h: "El procurador: representación procesal", p: ["El procurador representa a la parte ante el juzgado. Presenta los escritos, recibe las notificaciones, controla los plazos y mantiene informado al abogado de cada resolución. La ley atribuye esta representación a los procuradores, salvo que otra norma disponga lo contrario. Puedes ver con más detalle [qué hace un procurador en un procedimiento](/articulos/funciones-del-procurador)."] },
+      { h: "Cuándo hacen falta los dos", p: ["La regla general de la Ley de Enjuiciamiento Civil es que se actúe con abogado y con procurador. Las excepciones son limitadas: los juicios verbales de hasta 2.000 euros y la petición inicial del proceso monitorio.", "Si después hay que ejecutar lo reclamado en un monitorio y la cantidad supera los 2.000 euros, vuelven a ser necesarios los dos. Estas excepciones se interpretan de forma estricta, así que conviene comprobar cada caso."] },
+      { h: "¿Puede un abogado hacer de procurador?", p: ["Como regla general, no: la representación procesal corresponde al procurador. Son dos profesiones separadas, con colegios y funciones propios."] },
+      { h: "Quién los contrata y cuánto cuesta", p: ["Es la parte quien contrata a ambos. Los derechos del procurador se rigen por arancel; puedes ver una referencia en [cuánto cobra un procurador en Valencia](/precio-procurador-valencia) o calcularla en la [calculadora de aranceles](/calculadora-aranceles)."] },
+      { h: "Si eres abogado y tu asunto está en Valencia", p: ["Consulta cómo trabajamos con [abogados y despachos](/procurador-para-abogados) y con [despachos de otras provincias](/procurador-valencia-despachos-otras-provincias)."] },
+    ],
+  },
 ];
 
 export const ARTICLES: Article[] = BASE_ARTICLES.map((a) => ({ ...a, body: [...a.body, ...(ARTICLE_EXTENSIONS[a.slug] ?? [])] }));
