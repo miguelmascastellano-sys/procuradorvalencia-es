@@ -41,8 +41,8 @@ const BASE_ARTICLES: Article[] = [
   },
   {
     slug: "funciones-del-procurador",
-    title: "Funciones del procurador en un procedimiento judicial",
-    description: "La representación procesal, la comunicación con el órgano judicial y el seguimiento de actuaciones: el papel del procurador explicado con claridad.",
+    title: "Funciones del procurador y representación procesal",
+    description: "Qué es la representación procesal, cómo se comunica el procurador con el juzgado y qué actuaciones sigue en cada procedimiento.",
     date: "2026-10-01",
     body: [
     ],

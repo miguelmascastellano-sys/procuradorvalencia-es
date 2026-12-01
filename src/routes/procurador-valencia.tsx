@@ -42,7 +42,7 @@ function Page() {
   return <>
     <JsonLd data={faqJsonLd(FAQ)} />
     <JsonLd data={breadcrumbJsonLd([{ name: "Inicio", path: "/" }, { name: "Procurador en Valencia capital", path: "/procurador-valencia" }])} />
-    <PageHeader eyebrow="Valencia capital" title="Procurador en Valencia capital" intro={<p>Representación procesal ante los juzgados y tribunales de Valencia para abogados, despachos y particulares, con seguimiento ordenado de cada procedimiento.</p>} />
+    <PageHeader eyebrow="Valencia capital" title="Procurador en Valencia capital" intro={<p>Representación procesal ante los juzgados y tribunales de Valencia para abogados, despachos y particulares, con seguimiento ordenado de cada procedimiento. Somos procuradores de los tribunales, a veces llamados procuradores judiciales, y actuamos ante los juzgados de Valencia capital.</p>} />
     <Section label="Valencia capital" title="Procura en la Ciudad de la Justicia."><Prose blocks={BLOCKS} /></Section>
     <Section label="Áreas" title="Qué procedimientos atendemos.">
       <Numbered items={[
