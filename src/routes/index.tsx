@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { seo, legalServiceJsonLd, websiteJsonLd, SITE } from "@/lib/site";
 import { SERVICES, ATTRIBUTES } from "@/lib/services";
 import { ContactBand, Faq, faqJsonLd, JsonLd, Numbered, Related, Section } from "@/components/site/blocks";
-import architecture from "@/assets/editorial-arquitectura.jpg";
-import contemporary from "@/assets/arquitectura-contemporanea.jpg";
+import architecture from "@/assets/editorial-arquitectura.webp";
+import contemporary from "@/assets/arquitectura-contemporanea.webp";
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
 

@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { SITE } from "@/lib/site";
 import { Button } from "@/components/ui/button";
-import architecture from "@/assets/arquitectura-contemporanea.jpg";
+import architecture from "@/assets/arquitectura-contemporanea.webp";
 
 export function PageHeader({ eyebrow, title, intro }: { eyebrow: string; title: string; intro?: ReactNode }) {
   return (

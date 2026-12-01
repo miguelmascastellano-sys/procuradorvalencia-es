@@ -4,7 +4,7 @@ import { seo, personJsonLd, breadcrumbJsonLd, SITE } from "@/lib/site";
 import { ATTRIBUTES } from "@/lib/services";
 import { JsonLd, PageHeader, Section } from "@/components/site/blocks";
 import { Button } from "@/components/ui/button";
-import despachoTrabajo from "@/assets/arquitectura-contemporanea.jpg";
+import despachoTrabajo from "@/assets/arquitectura-contemporanea.webp";
 
 export const Route = createFileRoute("/el-despacho")({
   head: () => seo({
