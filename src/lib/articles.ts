@@ -104,6 +104,6 @@ const BASE_ARTICLES: Article[] = [
   },
 ];
 
-export const ARTICLES: Article[] = BASE_ARTICLES.map((a) => ({ ...a, body: [...a.body, ...(ARTICLE_EXTENSIONS[a.slug] ?? [])] }));
+export const ARTICLES: Article[] = BASE_ARTICLES.map((a) => ({ ...a, body: [...a.body, ...(ARTICLE_EXTENSIONS[a.slug] ?? [])] })).sort((x, y) => y.date.localeCompare(x.date));
 
 export const getArticle = (slug: string) => ARTICLES.find((a) => a.slug === slug);
